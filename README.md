@@ -1,3 +1,4 @@
+![CI](https://github.com/lavkush2336/nexus-rag-pipeline/actions/workflows/ci.yml/badge.svg)
 # Nexus Closed-Loop RAG Pipeline
 
 Nexus is a production-ready **Retrieval-Augmented Generation (RAG)** system powered by Google Gemini and Elasticsearch. It combines semantic document retrieval with iterative self-evaluation to produce grounded, high-confidence answers.
