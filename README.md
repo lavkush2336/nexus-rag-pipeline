@@ -373,16 +373,6 @@ Contributions welcome! Please:
 3. Commit changes with clear messages
 4. Submit a pull request
 
-## License
-
-MIT License - see LICENSE file
-
-## Support
-
-- 📖 [Full API Documentation](API_DOCUMENTATION.md)
-- 🎨 [UI Architecture Guide](UI_ARCHITECTURE.md)
-- 🔄 [User Flows](USER_FLOW.md)
-- 📋 [Component Map](COMPONENT_MAP.md)
 
 ## Roadmap
 
@@ -395,6 +385,6 @@ MIT License - see LICENSE file
 - [ ] User authentication and multi-tenancy
 - [ ] Advanced analytics dashboard
 
----
 
-**Built with ❤️ for the Gemini AI community**
+
+
